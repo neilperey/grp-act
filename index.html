@@ -1,13 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Simple Page</title>
-	<link rel="stylesheet" href="script.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bright Horizon - Home</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f7f9fc;
+            color: #333;
+        }
+        header {
+            background-color: #3467eb;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(52, 103, 235, 0.3);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+            cursor: default;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #ff6f61;
+        }
+        .hero {
+            background: linear-gradient(
+                rgba(52, 103, 235, 0.7), 
+                rgba(52, 103, 235, 0.7)
+            ), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 140px 20px 160px;
+        }
+        .hero h2 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.3em;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+        .btn-primary {
+            background-color: #ff6f61;
+            border: none;
+            padding: 14px 36px;
+            font-size: 1.1em;
+            color: white;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(255, 111, 97, 0.5);
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary:hover {
+            background-color: #e35b50;
+            box-shadow: 0 8px 20px rgba(227, 91, 80, 0.6);
+        }
+        section.intro {
+            max-width: 900px;
+            margin: 60px auto 80px;
+            padding: 0 20px;
+            text-align: center;
+        }
+        section.intro h3 {
+            color: #3467eb;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        section.intro p {
+            font-size: 1.15em;
+            line-height: 1.6;
+            color: #555;
+        }
+        footer {
+            background-color: #e7ecf7;
+            text-align: center;
+            padding: 20px 10px;
+            color: #555;
+            font-size: 0.9em;
+        }
+    </style>
 </head>
 <body>
-	<h1>Welcome to My Simple Page</h1>
-	<p>This is a basic HTML page.</p>
+    <header>
+        <h1>Bright Horizon</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="about.html">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Innovative Solutions for a Brighter Tomorrow</h2>
+        <p>Empowering your business with technology that transforms and inspires.</p>
+        <a href="about.html" class="btn-primary">Learn More</a>
+    </div>
+
+    <section class="intro">
+        <h3>Welcome to Bright Horizon</h3>
+        <p>
+            We specialize in delivering top-notch technology services tailored to your unique needs. 
+            Whether you're a growing startup or an established enterprise, our expertise helps you navigate the 
+            digital landscape with confidence. Our team is committed to innovation, integrity, and customer success.
+        </p>
+    </section>
+
+    <footer>
+        &copy; 2025 Bright Horizon. All rights reserved.
+    </footer>
 </body>
 </html>
