@@ -1,13 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Simple Page</title>
-	<link rel="stylesheet" href="script.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Headlines</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .headline { margin-bottom: 20px; padding: 10px; border: 1px solid #ddd; }
+        .headline h2 { margin: 0; }
+        .headline a { text-decoration: none; color: #007bff; }
+    </style>
 </head>
 <body>
-	<h1>Welcome to My Simple Page</h1>
-	<p>This is a basic HTML page.</p>
+    <h1>Top News Headlines</h1>
+    <div id="news-container">
+        <!-- News articles will be inserted here dynamically or statically -->
+        <div class="headline">
+            <h2><a href="https://example.com/article1">Breaking News: Example Headline 1</a></h2>
+            <p>Source: Example News</p>
+        </div>
+        <div class="headline">
+            <h2><a href="https://example.com/article2">Another Headline</a></h2>
+            <p>Source: Another Source</p>
+        </div>
+        <!-- Add more as needed -->
+    </div>
+
+    <script>
+        // Optional: Fetch news dynamically using JavaScript (requires CORS-enabled API or proxy)
+        // Example with fetch (replace with your API endpoint)
+        // fetch('https://newsapi.org/v2/top-headlines?country=us&apiKey=YOUR_API_KEY')
+        //     .then(response => response.json())
+        //     .then(data => {
+        //         const container = document.getElementById('news-container');
+        //         container.innerHTML = ''; // Clear static content
+        //         data.articles.forEach(article => {
+        //             const div = document.createElement('div');
+        //             div.className = 'headline';
+        //             div.innerHTML = `<h2><a href="${article.url}">${article.title}</a></h2><p>Source: ${article.source.name}</p>`;
+        //             container.appendChild(div);
+        //         });
+        //     });
+    </script>
 </body>
 </html>

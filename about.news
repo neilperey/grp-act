@@ -1,0 +1,18 @@
+import requests
+
+def fetch_news(api_key, country='us', category='general'):
+    url = f'https://newsapi.org/v2/top-headlines?country={country}&category={category}&apiKey={api_key}'
+    response = requests.get(url)
+    if response.status_code == 200:
+        data = response.json()
+        articles = data.get('articles', [])
+        for article in articles[:5]:  # Limit to 5 headlines
+            print(f"Title: {article['title']}")
+            print(f"Source: {article['source']['name']}")
+            print(f"URL: {article['url']}")
+            print("-" * 50)
+    else:
+        print(f"Error: {response.status_code} - {response.text}")
+
+# Replace 'YOUR_API_KEY' with your actual key
+fetch_news('YOUR_API_KEY')
